@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<Foundry>
+<VM>
+<VMId type="string">52 e9 6d 2f 50 2e 3c ee-31 7a 03 11 7f 71 c9 29</VMId>
+<ClientMetaData>
+<clientMetaDataAttributes/>
+<HistoryEventList/></ClientMetaData>
+<vmxPathName type="string">Clone of Ubuntu-20.04.vmx</vmxPathName></VM></Foundry>
